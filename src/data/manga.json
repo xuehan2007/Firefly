@@ -1,6 +1,37 @@
 {
   "manga": [
     {
+      "id": "cm-renyugongzhudeduibuqidacan",
+      "title": "人魚公主的對不起大餐",
+      "titleJp": "人魚姫のごめんねごはん,人鱼公主的海鲜朋友,人魚公主的對不起大餐,人鱼公主的对不起大餐",
+      "cover": "https://sr.mangafunb.fun/r/renyugongzhudeduibuqidacan/cover/1651034349.jpg.328x422.jpg",
+      "platform": "拷贝漫画",
+      "authors": [
+        {
+          "name": "野田宏",
+          "pathWord": "yetianhong"
+        },
+        {
+          "name": "若松卓宏",
+          "pathWord": "ruosongzhuohong"
+        }
+      ],
+      "score": 4,
+      "status": "completed",
+      "progress": 0,
+      "totalEpisodes": 41,
+      "unit": "话",
+      "year": 2020,
+      "studio": "野田宏 / 若松卓宏",
+      "tags": [
+        "黑暗，搞笑"
+      ],
+      "synopsis": "人魚公主的對不起大餐漫畫 ，yawaspi的網絡連載 \r\n深愛著魚類的人魚公主，在鰹男被捕走之後，她決定上岸祭奠亡友，卻因為被告知“若不吃掉它就不能成佛”而嘗了一口—— \r\n太美味了！",
+      "review": "玩了很多的梗，结局意想不到",
+      "reviewDate": ""
+    },
+    {
+      "unit": "话",
       "id": "cm-xxhoudeshijie",
       "title": "5分後的世界",
       "titleJp": "五分后的世界,xx后的世界,5分後的世界,5分后的世界",
@@ -16,7 +47,6 @@
       "status": "completed",
       "progress": 0,
       "totalEpisodes": 66,
-      "unit": "话",
       "year": 2020,
       "studio": "福田宏",
       "tags": [
