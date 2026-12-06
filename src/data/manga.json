@@ -1,6 +1,33 @@
 {
   "manga": [
     {
+      "id": "cm-xxhoudeshijie",
+      "title": "5分後的世界",
+      "titleJp": "五分后的世界,xx后的世界,5分後的世界,5分后的世界",
+      "cover": "https://sx.mangafunb.fun/x/xxhoudeshijie/cover/1651208587.jpg.328x422.jpg",
+      "platform": "拷贝漫画",
+      "authors": [
+        {
+          "name": "福田宏",
+          "pathWord": "ftjh"
+        }
+      ],
+      "score": 2,
+      "status": "completed",
+      "progress": 0,
+      "totalEpisodes": 66,
+      "unit": "话",
+      "year": 2020,
+      "studio": "福田宏",
+      "tags": [
+        "血腥"
+      ],
+      "synopsis": "xx後的世界漫畫 ，故事的舞臺是東京的池袋。主人公大和很在意與弟弟的關係，且自己心中的思念也沒能傳達給青梅竹馬的女孩子。然而某日，有一個驚人事件向三人襲來...!!!這是一個衝擊感滿滿的少年少女的故事！！",
+      "review": "开头无脑男主，到中后期才正常，有些坑也没填",
+      "reviewDate": ""
+    },
+    {
+      "unit": "话",
       "id": "cm-sasacaozhi",
       "title": "殺殺草紙",
       "titleJp": "杀杀草纸",
@@ -16,7 +43,6 @@
       "status": "completed",
       "progress": 0,
       "totalEpisodes": 0,
-      "unit": "话",
       "year": 2021,
       "studio": "驾笼真太郎",
       "tags": [
@@ -28,6 +54,7 @@
       "reviewDate": ""
     },
     {
+      "unit": "话",
       "id": "cm-womenbeisiliedexiatian",
       "title": "我們被撕裂的夏天",
       "titleJp": "我们被撕裂的夏天",
@@ -47,7 +74,6 @@
       "status": "completed",
       "progress": 0,
       "totalEpisodes": 33,
-      "unit": "话",
       "year": 2025,
       "studio": "宮月新 / 佐藤健太郎",
       "tags": [
@@ -59,6 +85,7 @@
       "reviewDate": ""
     },
     {
+      "unit": "话",
       "id": "cm-yongshengzuifa",
       "title": "永生罪罰",
       "titleJp": "永生罪罰,永生罪罚",
@@ -74,7 +101,6 @@
       "status": "completed",
       "progress": 0,
       "totalEpisodes": 0,
-      "unit": "话",
       "year": 2026,
       "studio": "佐藤健太郎",
       "tags": [
