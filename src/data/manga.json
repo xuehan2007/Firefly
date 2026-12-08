@@ -1,6 +1,31 @@
 {
   "manga": [
     {
+      "id": "cm-shancunxinghuo",
+      "title": "亞惠佳奈瑠",
+      "titleJp": "山村幸活,山村幸活,亚惠佳奈瑠,未盡之花,未尽之花",
+      "cover": "https://ss.mangafunb.fun/s/shancunxinghuo/cover/1691918408.jpg.328x422.jpg",
+      "platform": "拷贝漫画",
+      "authors": [
+        {
+          "name": "笹仓绫人",
+          "pathWord": "xclr"
+        }
+      ],
+      "score": 4,
+      "status": "completed",
+      "progress": 0,
+      "totalEpisodes": 0,
+      "unit": "话",
+      "year": 2023,
+      "studio": "笹仓绫人",
+      "tags": [],
+      "synopsis": "而立之年，一事無成，煢煢孑立的眼鏡帥哥大叔，要想尋死之時偶遇山村老妖的狗糧故事。短篇之後可能會有連載。",
+      "review": "童话般的故事 美好的结局 或许我得去山里走一遭",
+      "reviewDate": ""
+    },
+    {
+      "unit": "话",
       "id": "cm-renyugongzhudeduibuqidacan",
       "title": "人魚公主的對不起大餐",
       "titleJp": "人魚姫のごめんねごはん,人鱼公主的海鲜朋友,人魚公主的對不起大餐,人鱼公主的对不起大餐",
@@ -20,7 +45,6 @@
       "status": "completed",
       "progress": 0,
       "totalEpisodes": 41,
-      "unit": "话",
       "year": 2020,
       "studio": "野田宏 / 若松卓宏",
       "tags": [
