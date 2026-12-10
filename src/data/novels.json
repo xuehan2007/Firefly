@@ -1,6 +1,36 @@
 {
   "novels": [
     {
+      "id": "esj-1783663064",
+      "source": "esj",
+      "title": "把灾厄们收养回家了",
+      "titleJp": "",
+      "cover": "https://p.sda1.dev/33/42a0fdcb3088b149e3eab54be7879ad1/8396f73a5551dbe835a9b13ce3069b17_335045_ori.jpg",
+      "platform": "ESJ Zone",
+      "category": "韩国轻小说",
+      "score": 3,
+      "status": "completed",
+      "progress": 0,
+      "totalEpisodes": 0,
+      "unit": "章",
+      "year": 2026,
+      "studio": "애욕",
+      "tags": [
+        "R15+3",
+        "后宫",
+        "重女",
+        "幻想",
+        "养成",
+        "育儿"
+      ],
+      "synopsis": "女儿们一个个都非常可怕\n虽然并不是在不知情的情况下收养她们的，但是……",
+      "review": "后期真的就是在ccb",
+      "reviewDate": "",
+      "statusText": "",
+      "type": "韓輕",
+      "lastUpdate": "2026-07-22"
+    },
+    {
       "unit": "章",
       "category": "中国网文",
       "platform": "起点中文网",
