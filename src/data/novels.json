@@ -1,18 +1,44 @@
 {
   "novels": [
     {
+      "id": "qd-1020600643",
+      "qidianId": "1020600643",
+      "source": "qidian",
+      "title": "诡秘地海",
+      "titleJp": "",
+      "cover": "https://qidian.qpic.cn/qdbimg/349573/1020600643/600",
+      "platform": "起点中文网",
+      "category": "中国网文",
+      "score": 5,
+      "status": "completed",
+      "progress": 0,
+      "totalEpisodes": 0,
+      "unit": "章",
+      "year": 2020,
+      "studio": "狐尾的笔",
+      "tags": [
+        "奇幻",
+        "神秘幻想"
+      ],
+      "synopsis": "新书《道诡异仙》已经签约，喜欢的朋友可以去看看。\n　　漆黑诡秘的地下海泽，神秘的岛屿惊悚的畸形怪物，人类不是这鬼地方的主角，疯癫与死亡才是。\n　　对那些海底东西的卑微祈求，只会让可怜虫们在黑暗苟延残喘逐渐畸形，想要找回人类昔日荣光，唯有驾驶蒸汽船带着必死决心闯进地海！\n　　群号：879505701",
+      "review": "克苏鲁网文神作我认为堪比诡秘之主",
+      "reviewDate": "",
+      "statusText": "完本",
+      "words": "241万"
+    },
+    {
+      "unit": "章",
+      "category": "韩国轻小说",
+      "platform": "ESJ Zone",
       "id": "esj-1783663064",
       "source": "esj",
       "title": "把灾厄们收养回家了",
       "titleJp": "",
       "cover": "https://p.sda1.dev/33/42a0fdcb3088b149e3eab54be7879ad1/8396f73a5551dbe835a9b13ce3069b17_335045_ori.jpg",
-      "platform": "ESJ Zone",
-      "category": "韩国轻小说",
       "score": 3,
       "status": "completed",
       "progress": 0,
       "totalEpisodes": 0,
-      "unit": "章",
       "year": 2026,
       "studio": "애욕",
       "tags": [
